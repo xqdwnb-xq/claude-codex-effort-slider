@@ -1,0 +1,12 @@
+{
+  "name": "claude-codex-model-effort-selector",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "description": "Claude Desktop adapter for ABING1111/dsh-codex-model-effort-selector",
+  "scripts": {
+    "status": "node tools/manage.mjs status",
+    "install-plugin": "node tools/manage.mjs install",
+    "uninstall-plugin": "node tools/manage.mjs uninstall"
+  }
+}

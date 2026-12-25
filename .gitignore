@@ -1,0 +1,17 @@
+# Local build output and Claude installation archives
+*.asar
+*.asar.unpacked/
+.claude-effort/ 
+runtime/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and local secrets
+*.log
+.env
+.env.*
+*.pem
